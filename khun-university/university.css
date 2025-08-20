@@ -1,0 +1,217 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: white;
+    position: relative;
+    min-height: 100vh;
+
+    /* Background image */
+    background: url('UNI\ \(2\).jpg') no-repeat center center/cover;
+}
+ /* Typing animation */
+    .typing {
+      width: 0;
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 2px solid rgb(255, 255, 255);
+      font-size: 28px;
+      animation: typing 3s steps(50) forwards, blink 0.7s step-end;
+    }
+    @keyframes typing {
+      to { width: 27ch; }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+    body.dark-mode {
+      background-color: #121212;
+      color: #eee;
+}
+body.dark-mode .highlight-section {
+      background-color: #1a1a1a;
+    }
+    .dark-mode-toggle {
+      position: fixed;
+      top: 10px;
+      right: 15px;
+      padding: 10px 15px;
+      background-color: #444;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      z-index: 1000;
+}
+    body.dark-mode .contact-form input,
+    body.dark-mode .contact-form textarea {
+      background-color: #333;
+      color: #eee;
+      border: 1px solid #666;
+    }
+
+.why-choose-us {
+  padding: 50px 0;
+  text-align: center;
+}
+.why-choose-us h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+}
+
+.card {
+  background-color: #333; /* Use a color that fits your theme */
+  color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 30%; /* Adjust as needed */
+  margin: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card i {
+  font-size: 3rem;
+  color: #007bff; /* Use your brand color */
+  margin-bottom: 15px;
+}
+/* Professional overlay */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 30, 50, 0.6); /* Deep navy dim effect */
+    z-index: -1;
+}
+
+h1 {
+    background: rgba(20, 40, 70, 0.7); /* Deep navy with transparency */
+    padding: 20px;
+    margin: 0;
+}
+h2 {
+    color: #f0f0f0; /* Light gray for contrast */
+    margin-top: 20px;
+}
+p {
+    font-size: 3vmin;
+    line-height: 2em;
+    letter-spacing: 0.15em;
+}
+.navbar {
+    background: rgba(25, 50, 85, 0.7); /* Professional navy navbar */
+    overflow: hidden;
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background: rgba(15, 35, 65, 0.9);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #1a3555; /* Deep navy button */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #10243d;
+}
+
+section {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+footer {
+  background-color: #222; /* A dark color for the footer */
+  color: #bbb;
+  padding: 40px 0;
+  font-family: sans-serif; /* Use your main font */
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px; /* Match your main container width */
+  margin: 0 auto;
+}
+
+.footer-section {
+  width: 30%; /* Adjust as needed */
+  margin-bottom: 20px;
+}
+
+.footer-section h4 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-section p, .footer-section ul {
+  font-size: 0.9rem;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-section a:hover {
+  color: #fff;
+}
+
+.socials a {
+  font-size: 1.5rem;
+  margin-right: 15px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #444;
+  margin-top: 20px;
+}
+ #scrollTopBtn {
+            display: none;
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 99;
+            background-color: #1a3555; /* Deep navy */
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 18px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: background 0.3s, transform 0.2s;
+        }

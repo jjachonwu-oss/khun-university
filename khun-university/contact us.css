@@ -1,0 +1,84 @@
+        #scrollTopBtn:hover {
+            background-color: #10243d;
+            transform: scale(1.1);
+        }
+        /* General Body and Layout */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f8f9fa; /* Very light grey background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Form Container */
+.contact-form-container {
+    background-color: #ffffff;
+    padding: 3rem; /* Use a larger padding for a spacious feel */
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06); /* A much softer shadow */
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+}
+
+/* Form Title */
+h2 {
+    text-align: center;
+    color: #343a40; /* Darker text for professionalism */
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    font-weight: 600; /* Bolder for emphasis */
+}
+
+/* Form Groups and Elements */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #6c757d; /* Muted grey for a softer look */
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px 0; /* Add vertical padding but no horizontal */
+    border: none; /* Remove border entirely */
+    border-bottom: 1px solid #ced4da; /* Add a professional bottom border */
+    background: transparent;
+    font-size: 1rem;
+    color: #495057;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    border-color: #007bff; /* Keep the classic blue focus color */
+    outline: none;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 0.75rem; /* Standard button padding */
+    background-color: #343a40; /* Dark button for a professional feel */
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #495057; /* Slightly lighter on hover */
+}
